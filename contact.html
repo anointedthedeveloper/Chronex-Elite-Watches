@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Chronex Elite Watches</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">CHRONEX<span class="elite">ELITE</span></a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="collection.html">Collection</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-content">
+            <h1 class="fade-in-up">Get in Touch</h1>
+            <p class="fade-in-up delay-1">We're here to help you find your perfect timepiece</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container reveal-left">
+                    <h2>Send Us a Message</h2>
+                    <p class="form-subtitle">Fill out the form below and our team will get back to you within 24 hours</p>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <span class="form-line"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <span class="form-line"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">I'm Interested In</label>
+                            <select id="interest" name="interest" required>
+                                <option value="">Select an option</option>
+                                <option value="purchase">Purchasing a Watch</option>
+                                <option value="service">Watch Servicing</option>
+                                <option value="consultation">Private Consultation</option>
+                                <option value="custom">Custom Design</option>
+                                <option value="other">Other Inquiry</option>
+                            </select>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter" class="checkbox-label">Subscribe to our newsletter for exclusive offers and updates</label>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <span>Send Message</span>
+                            <div class="button-glow"></div>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info reveal-right">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>Visit Our Boutique</h3>
+                        <p>Rue du Rhône 123<br>1204 Geneva, Switzerland</p>
+                        <p class="info-hours">Mon-Sat: 10:00 - 19:00<br>Sunday: By Appointment</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+41225551234">+41 22 555 1234</a></p>
+                        <p class="info-detail">Available Mon-Fri, 9:00-18:00 CET</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">✉️</div>
+                        <h3>Email Us</h3>
+                        <p><a href="mailto:info@chronexelite.com">info@chronexelite.com</a></p>
+                        <p class="info-detail">We respond within 24 hours</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">💬</div>
+                        <h3>Live Chat</h3>
+                        <p>Chat with our experts</p>
+                        <button class="chat-button">Start Chat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="map-overlay">
+            <div class="map-info">
+                <h3>Our Geneva Boutique</h3>
+                <p>Experience our collection in person at our flagship location in the heart of Geneva's luxury district</p>
+                <a href="#" class="map-button">Get Directions</a>
+            </div>
+        </div>
+        <div class="map-placeholder">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2760.5!2d6.143!3d46.204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDbCsDEyJzE0LjQiTiA2wrAwOCczNC44IkU!5e0!3m2!1sen!2s!4v1234567890" width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How long does delivery take?</h3>
+                    <p>We offer complimentary worldwide shipping. Delivery typically takes 3-5 business days with full insurance and tracking.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer customization?</h3>
+                    <p>Yes, we offer bespoke services including custom engravings, dial modifications, and strap selections. Contact us for details.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is your warranty policy?</h3>
+                    <p>All Chronex Elite watches come with a comprehensive 5-year international warranty covering manufacturing defects.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I schedule a private viewing?</h3>
+                    <p>Absolutely. We offer private consultations at our boutique or can arrange viewings at your preferred location.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you accept trade-ins?</h3>
+                    <p>Yes, we accept luxury watch trade-ins. Our experts will provide a fair valuation for your timepiece.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What payment methods do you accept?</h3>
+                    <p>We accept all major credit cards, bank transfers, and cryptocurrency. Financing options are also available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Connected</h2>
+                <p>Subscribe to receive exclusive offers, new collection launches, and horological insights</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <div class="social-links-large">
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CHRONEX<span class="elite">ELITE</span></h3>
+                    <p>Crafting timeless luxury since 1973</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="collection.html">Collection</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Servicing</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Chronex Elite Watches. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
